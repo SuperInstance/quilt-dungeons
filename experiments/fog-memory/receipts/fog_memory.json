@@ -1,0 +1,144 @@
+{
+  "body": {
+    "experiment": "fog_memory",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "greedy": {
+      "rows": [
+        {
+          "seed": 1,
+          "score": 30,
+          "loot": 1,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 2,
+          "score": 5.699999999999999,
+          "loot": 1,
+          "turns": 23,
+          "won": false
+        },
+        {
+          "seed": 3,
+          "score": 20,
+          "loot": 0,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 4,
+          "score": 5.1,
+          "loot": 1,
+          "turns": 29,
+          "won": false
+        },
+        {
+          "seed": 5,
+          "score": -3.1,
+          "loot": 0,
+          "turns": 31,
+          "won": false
+        },
+        {
+          "seed": 6,
+          "score": 20,
+          "loot": 0,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 7,
+          "score": 30,
+          "loot": 1,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 8,
+          "score": 4.1,
+          "loot": 1,
+          "turns": 19,
+          "won": false
+        }
+      ],
+      "avg": 13.975,
+      "wins": 0
+    },
+    "memory": {
+      "rows": [
+        {
+          "seed": 1,
+          "score": 30,
+          "loot": 1,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 2,
+          "score": 5.699999999999999,
+          "loot": 1,
+          "turns": 23,
+          "won": false
+        },
+        {
+          "seed": 3,
+          "score": 20,
+          "loot": 0,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 4,
+          "score": 5.1,
+          "loot": 1,
+          "turns": 29,
+          "won": false
+        },
+        {
+          "seed": 5,
+          "score": -3.1,
+          "loot": 0,
+          "turns": 31,
+          "won": false
+        },
+        {
+          "seed": 6,
+          "score": 20,
+          "loot": 0,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 7,
+          "score": 30,
+          "loot": 1,
+          "turns": 200,
+          "won": false
+        },
+        {
+          "seed": 8,
+          "score": 4.5,
+          "loot": 1,
+          "turns": 15,
+          "won": false
+        }
+      ],
+      "avg": 14.025,
+      "wins": 0
+    },
+    "verdict": {
+      "memory_beats_greedy": true,
+      "either_wins": false
+    }
+  },
+  "tip": "8b7dd4a36fe4e18cf80101814d6f2220b3406403d4b4e97f1926cc9ae7c95a63"
+}
